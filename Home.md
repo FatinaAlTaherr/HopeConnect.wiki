@@ -104,7 +104,7 @@ This structure ensures a clear separation of concerns, making the project modula
 <br>
 
 ### 💜 API Documentation
-API is fully documented and accessible via Postman. Visit the following link once the backend server is running: <a href=""><strong>API documentation</strong></a>. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
+API is fully documented and accessible via Postman. Visit the following link once the backend server is running: <a href="https://documenter.getpostman.com/view/44572932/2sB2qXmieF"><strong>API documentation</strong></a>. This documentation includes details about all available endpoints, request parameters, response formats, and example requests and responses.
 
 <br>
 
