@@ -138,7 +138,7 @@ public class EmailSenderService {
         // Implementation details...  
     }  
 } 
-
+```
 
 ## Configuration
 
