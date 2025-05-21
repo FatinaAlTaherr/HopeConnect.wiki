@@ -21,7 +21,12 @@ HopeConnect is a platform dedicated to empowering orphanages, sponsors, and volu
 
 ### 💜 Additional Features
 1. **Real-time Chat System**: Two-way communication between sponsors, staff, and volunteers allows efficient collaboration. Each group has its own dedicated chat channel per event.
-2. **External APIs**: Integrated APIs are used to enhance data accuracy and automate specific operations such as email verification, weather-based planning for events, etc.
+2. **External APIs**:
+   - **OpenCage Geocoding API**: Converts addresses into geographic coordinates to calculate the distance between volunteers and service request locations.
+   - **OpenAI ChatGPT API**: Generates detailed and compassionate orphan reports based on their personal and medical data.
+   - **JavaMailSender (Spring)**: Sends verification and notification emails to donors, partners, and orphanage owners.
+   - **Stripe API**: Manages secure donation payments for emergency campaigns and long-term sponsorships.
+
 
 <br>
 
@@ -40,7 +45,7 @@ HopeConnect is built using a modular and layered architecture to ensure scalabil
 - **Backend**: Built using **Spring Boot**, delivering RESTful APIs to manage all core logic and data.
 - **Database**: Uses **MySQL**, providing a reliable and scalable relational database for secure data storage.
 - **Messaging**: Real-time messaging is powered by **RabbitMQ**, ensuring asynchronous and event-driven communication.
-- **External APIs**: Various APIs are integrated to enrich data, automate tasks, and enhance user experience.
+- **External APIs**: Integrates several third-party services to enhance functionality:
 
 <br>
 
