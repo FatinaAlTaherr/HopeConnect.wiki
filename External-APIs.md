@@ -94,7 +94,8 @@ public class ChatbotService {
     public String generateOrphanReport(Orphan orphan) {  
         // Implementation details...  
     }  
-}  
+}
+```  
 
 
 ## Configuration
