@@ -20,7 +20,7 @@ public class GeocodingService {
 ```
 
 
-# Configuration
+## Configuration
 
 | Parameter        | Value                                                    |
 |------------------|----------------------------------------------------------|
@@ -35,7 +35,7 @@ public class GeocodingService {
 Map<String, Float> coords = geocodingService.getGeocodingData("123 Main St");  
 float lat = coords.get("lat");  
 float lng = coords.get("lng");  
-
+```
 
 # 2. Stripe Payment API
 
@@ -56,9 +56,9 @@ public class EmergencyStripeService {
         // Implementation details...  
     }  
 } 
+```
 
-
-# Configuration
+## Configuration
 
 | Parameter           | Value                                               |
 |---------------------|-----------------------------------------------------|
@@ -97,7 +97,7 @@ public class ChatbotService {
 }  
 
 
-# Configuration
+## Configuration
 
 | Parameter        | Value                                |
 |------------------|--------------------------------------|
@@ -115,7 +115,7 @@ Gender: [Gender]
 DoB: [Date]  
 Education: [Status]  
 Health: [Condition]  
-
+```
 
 # 4. Email Service (SMTP)
 
@@ -139,7 +139,7 @@ public class EmailSenderService {
 } 
 
 
-# Configuration
+## Configuration
 
 | Parameter          | Value                         |
 |--------------------|------------------------------|
@@ -159,11 +159,7 @@ public class EmailSenderService {
    - Emergency campaigns
    - Urgent requests
 
-graph TD
-    A[HopeConnect] -->|Geocode| B[OpenCage]
-    A -->|Payments| C[Stripe]
-    A -->|Reports| D[ChatGPT]
-    A -->|Notifications| E[SMTP Server]
+![image](https://github.com/user-attachments/assets/ca0c9752-9c11-4a6e-869d-6de170681d1f)
 
 # Error Handling
 
@@ -220,6 +216,7 @@ public void sendWithRateLimit(EmailMessage message) {
         dailyCount++;
     }
 }
+```
 # Security
 
 ## 1. All APIs
